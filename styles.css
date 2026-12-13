@@ -165,6 +165,14 @@ body {
   transform: translateY(-100%);
 }
 
+/* A keyboard focus on a header link brings the header back, and keeps it
+   while the focus stays there: the links are still in the tab order when it
+   has slid away, and the focus must be seen where it lands. A mouse click
+   is not :focus-visible, so the scroll behaviour is unchanged for it. */
+.header.header-hidden:has(:focus-visible) {
+  transform: translateY(0);
+}
+
 .header-content {
   max-width: 1200px;
   height: 100%;
