@@ -165,10 +165,13 @@ body {
   transform: translateY(-100%);
 }
 
-/* A keyboard focus on a header link brings the header back, and keeps it
-   while the focus stays there: the links are still in the tab order when it
-   has slid away, and the focus must be seen where it lands. A mouse click
-   is not :focus-visible, so the scroll behaviour is unchanged for it. */
+/* The header's links stay in the tab order when it has slid away, so a
+   keyboard focus could land on one off the screen. While a link in it shows
+   its focus ring the header stays in view, and it slides away again once the
+   focus leaves it. A link focused by a mouse click shows no ring, so the
+   header hides on scroll as before — until a key is pressed (Escape closing
+   the QR window, Page Down, Space): the browser then shows the ring, and the
+   header stays with it. */
 .header.header-hidden:has(:focus-visible) {
   transform: translateY(0);
 }
