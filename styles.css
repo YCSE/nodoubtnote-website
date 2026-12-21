@@ -14,6 +14,7 @@
   --color-primary: #FF6B35;
   --color-primary-light: #FF8C5A;
   --color-primary-dark: #E55A2B;
+  --color-primary-text: #C2410C; /* Orange for text on light backgrounds: 5.18:1 on #FFFFFF, 4.96:1 on #FAFAFA */
   --color-primary-glow: rgba(255, 107, 53, 0.4);
   --color-primary-intense: rgba(255, 107, 53, 0.6);
 
@@ -427,7 +428,7 @@ body {
   font-family: var(--font-display);
   font-size: 1.1rem;
   font-weight: var(--font-weight-bold);
-  color: var(--color-primary);
+  color: var(--color-primary-text);
   margin: var(--space-xl) 0 var(--space-sm);
 }
 
