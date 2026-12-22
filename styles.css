@@ -17,6 +17,9 @@
   --color-primary-text: #C2410C; /* Orange for text on light backgrounds: 5.18:1 on #FFFFFF, 4.96:1 on #FAFAFA */
   --color-primary-glow: rgba(255, 107, 53, 0.4);
   --color-primary-intense: rgba(255, 107, 53, 0.6);
+  /* Orange fills under white button text: at least 4.5:1 even at the lightest stop */
+  --gradient-button: linear-gradient(135deg, #CF4714 0%, #B93C0B 100%);
+  --gradient-button-hover: linear-gradient(135deg, #C2410C 0%, #A8350A 100%);
 
   /* Rich Neutrals */
   --color-bg: #FAFAFA;
@@ -293,7 +296,7 @@ body {
 
 /* Android Button - Bold Orange */
 .btn-android {
-  background: linear-gradient(135deg, var(--color-primary) 0%, var(--color-primary-dark) 100%);
+  background: var(--gradient-button);
   color: white;
   box-shadow:
     0 4px 20px var(--color-primary-glow),
@@ -301,7 +304,7 @@ body {
 }
 
 .btn-android:hover {
-  background: linear-gradient(135deg, var(--color-primary-light) 0%, var(--color-primary) 100%);
+  background: var(--gradient-button-hover);
   transform: translateY(-3px);
   box-shadow:
     0 12px 40px var(--color-primary-intense),
@@ -316,7 +319,7 @@ body {
    Lives in the header, which leaves only ~8px below it on phones, so the
    glow stays tight enough not to spill onto the webtoon */
 .btn-download {
-  background: linear-gradient(135deg, var(--color-primary) 0%, var(--color-primary-dark) 100%);
+  background: var(--gradient-button);
   color: white;
   box-shadow:
     0 2px 6px rgba(255, 107, 53, 0.25),
@@ -324,7 +327,7 @@ body {
 }
 
 .btn-download:hover {
-  background: linear-gradient(135deg, var(--color-primary-light) 0%, var(--color-primary) 100%);
+  background: var(--gradient-button-hover);
   transform: translateY(-2px);
   box-shadow:
     0 3px 10px rgba(255, 107, 53, 0.35),
@@ -1110,7 +1113,6 @@ body {
   font-weight: var(--font-weight-semibold);
   text-transform: uppercase;
   letter-spacing: 0.1em;
-  opacity: 0.8;
   line-height: 1.2;
 }
 
@@ -1124,7 +1126,7 @@ body {
 
 /* App Download Button - Bold Orange on Navy */
 .cta-btn-download {
-  background: linear-gradient(135deg, var(--color-primary) 0%, var(--color-primary-dark) 100%);
+  background: var(--gradient-button);
   color: white;
   box-shadow:
     0 8px 32px var(--color-primary-glow),
@@ -1132,7 +1134,7 @@ body {
 }
 
 .cta-btn-download:hover {
-  background: linear-gradient(135deg, var(--color-primary-light) 0%, var(--color-primary) 100%);
+  background: var(--gradient-button-hover);
   box-shadow:
     0 16px 48px var(--color-primary-intense),
     inset 0 1px 0 rgba(255, 255, 255, 0.25);
