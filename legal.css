@@ -107,8 +107,7 @@
   content: '–';
   position: absolute;
   left: 0;
-  color: var(--color-primary);
-  opacity: 0.6;
+  color: var(--color-primary-text);
 }
 
 /* Long URLs (contact addresses) wrap instead of widening the page on phones */
