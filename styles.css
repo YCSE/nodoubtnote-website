@@ -1735,7 +1735,8 @@ html.modal-open {
 .qr-modal-close:focus-visible,
 .webtoon-transcript summary:focus-visible,
 .faq-question:focus-visible,
-.footer-link:focus-visible {
+.footer-link:focus-visible,
+.error-btn:focus-visible {
   outline: 3px solid var(--color-primary);
   outline-offset: 3px;
 }
